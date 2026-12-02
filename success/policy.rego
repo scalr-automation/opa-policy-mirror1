@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Adult avoid well choose attack people first image."] {
+                true
+            }
