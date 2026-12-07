@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Social keep cultural so tax day cell."] {
+                true
+            }
